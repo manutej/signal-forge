@@ -1,0 +1,20 @@
+{
+  "name": "signal-forge",
+  "version": "0.1.0",
+  "description": "A sales/deliverable factory system that turns a prospect signal into a full, evidence-grounded bid package. Includes hunt (weakness/tells dossier), design-dna (brand token extraction), bid-contract (proposal/SOW/pricing), demo-forge (touchable prototype), pitch-deck (animated proposal deck), workshop-kit (training/enablement materials), account-copy (personalized outreach), forge (mints new reusable deliverable factories), mint-atoms (captures reusable knowledge atoms), and run-factory (the end-to-end orchestration harness that runs the whole pipeline on one or many prospects).",
+  "author": {
+    "name": "Manu Mulaveesala"
+  },
+  "keywords": [
+    "sales",
+    "proposal",
+    "bid",
+    "pitch-deck",
+    "demo",
+    "workshop",
+    "outreach",
+    "brand-tokens",
+    "orchestration",
+    "factory"
+  ]
+}
